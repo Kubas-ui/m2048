@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Polityka Prywatności</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+</style>
+</head>
+<body>
+
+<h1>Polityka Prywatności</h1>
+
+<p>Ta aplikacja ("Gra") szanuje prywatność użytkowników i nie zbiera danych osobowych umożliwiających identyfikację użytkownika.</p>
+
+<h2>Jakie dane są zbierane</h2>
+<ul>
+    <li>Imię gracza (jeśli zostanie podane dobrowolnie)</li>
+    <li>Wynik gry (do celów rankingowych)</li>
+    <li>Anonimowe dane techniczne (np. wersja aplikacji, system operacyjny)</li>
+</ul>
+
+<h2>Wykorzystanie danych</h2>
+<p>Dane są wykorzystywane wyłącznie do:</p>
+<ul>
+    <li>wyświetlania rankingów</li>
+    <li>poprawy działania gry</li>
+</ul>
+
+<h2>Usługi zewnętrzne</h2>
+<p>Aplikacja korzysta z usług Google Firebase (Google LLC), które mogą gromadzić anonimowe dane zgodnie ze swoją polityką prywatności.</p>
+
+<p>Polityka prywatności Google:  
+<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+
+<h2>Kontakt</h2>
+<p>W sprawach dotyczących prywatności możesz skontaktować się pod adresem: <b>twoj_email@example.com</b></p>
+
+<p><i>Ostatnia aktualizacja: 2025</i></p>
+
+</body>
+</html>
